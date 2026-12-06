@@ -47,7 +47,7 @@ A growing collection of academic work, personal projects, and experiments.
 
 | Project | About |
 | :--- | :--- |
-| **Cake Ordering System** | A university group project. |
+| [**Cake Ordering System**](https://github.com/ajilao/Cake-Ordering-System) | A university group project involving web development, order processing, and AWS integration. |
 | **SQL Projects** | Database practice and analysis projects — in progress. |
 | **Roblox Cafe Simulator** | A personal game-development experiment — in progress. |
 | **Data Visualization Projects** | Exploring data storytelling and dashboard design — in progress. |
