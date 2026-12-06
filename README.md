@@ -11,7 +11,7 @@ I'm interested in the ways business, technology, and creativity come together to
 
 I'm still learning, experimenting, and figuring things out — and that's exactly what this space is for. Here, I share projects, document what I'm learning, and keep track of how I'm growing.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/auilao)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/auilao) [![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20My%20Website-7F00FF?style=for-the-badge&logo=githubpages&logoColor=white)](https://ajilao.github.io/GitHub-Portfolio/)
 
 </div>
 
